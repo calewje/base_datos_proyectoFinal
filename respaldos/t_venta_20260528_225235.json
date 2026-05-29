@@ -1,0 +1,10 @@
+[
+    {
+        "id_venta": 1,
+        "id_cliente": 1,
+        "id_producto": 2,
+        "cantidad": 2,
+        "total": 40.0,
+        "fecha_venta": "2026-05-28 22:39:42"
+    }
+]

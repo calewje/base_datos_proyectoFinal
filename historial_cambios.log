@@ -1,0 +1,29 @@
+[2026-05-28 22:34:19] ACCION: BACKUP | TABLA: t_cliente | DETALLE: Archivo: respaldos\t_cliente_20260528_223419.json
+[2026-05-28 22:34:19] ACCION: BACKUP | TABLA: t_producto | DETALLE: Archivo: respaldos\t_producto_20260528_223419.json
+[2026-05-28 22:34:19] ACCION: BACKUP | TABLA: t_venta | DETALLE: Archivo: respaldos\t_venta_20260528_223419.json
+[2026-05-28 22:37:23] ACCION: INSERT | TABLA: t_cliente | DETALLE: nombre=Lore, correo=lore@gmail.com
+[2026-05-28 22:37:50] ACCION: INSERT | TABLA: t_producto | DETALLE: nombre=cocita, precio=13.0, unidades=40
+[2026-05-28 22:37:59] ACCION: INSERT | TABLA: t_producto | DETALLE: nombre=takis, precio=20.0, unidades=15
+[2026-05-28 22:38:31] ACCION: INSERT | TABLA: t_producto | DETALLE: nombre=chocolate, precio=15.0, unidades=8
+[2026-05-28 22:38:44] ACCION: INSERT | TABLA: t_producto | DETALLE: nombre=paletas, precio=5.0, unidades=13
+[2026-05-28 22:39:42] ACCION: INSERT | TABLA: t_venta | DETALLE: cliente=1, producto=2, cantidad=2, total=40.00
+[2026-05-28 22:40:17] ACCION: INSERT | TABLA: t_cliente | DETALLE: nombre=china, correo=china@gmail.com
+[2026-05-28 22:41:18] ACCION: UPDATE | TABLA: t_cliente | DETALLE: id=1, nombre=chabela, correo=lore@gmail.com
+[2026-05-28 22:42:06] ACCION: INSERT | TABLA: t_cliente | DETALLE: nombre=chino, correo=chino@gmail.com
+[2026-05-28 22:42:26] ACCION: INSERT | TABLA: t_cliente | DETALLE: nombre=migue, correo=migue@gamil.com
+[2026-05-28 22:42:46] ACCION: UPDATE | TABLA: t_cliente | DETALLE: id=3, nombre=geovani, correo=chino@gmail.com
+[2026-05-28 22:43:03] ACCION: DELETE | TABLA: t_cliente | DETALLE: id=4
+[2026-05-28 22:43:36] ACCION: BACKUP | TABLA: t_cliente | DETALLE: Archivo: respaldos\t_cliente_20260528_224336.json
+[2026-05-28 22:44:06] ACCION: BACKUP | TABLA: t_cliente | DETALLE: Archivo: respaldos\t_cliente_20260528_224406.json
+[2026-05-28 22:44:32] ACCION: BACKUP | TABLA: t_cliente | DETALLE: Archivo: respaldos\t_cliente_20260528_224432.json
+[2026-05-28 22:45:13] ACCION: BACKUP | TABLA: t_cliente | DETALLE: Archivo: respaldos\t_cliente_20260528_224513.json
+[2026-05-28 22:49:35] ACCION: INSERT | TABLA: t_cliente | DETALLE: nombre=migue, correo=migue@gmail.com
+[2026-05-28 22:50:33] ACCION: UPDATE | TABLA: t_cliente | DETALLE: id=2, nombre=china, correo=china@gmail.com
+[2026-05-28 22:50:54] ACCION: DELETE | TABLA: t_cliente | DETALLE: id=4
+[2026-05-28 22:51:27] ACCION: INSERT | TABLA: t_producto | DETALLE: nombre=coca-cola, precio=22.0, unidades=41
+[2026-05-28 22:51:39] ACCION: INSERT | TABLA: t_producto | DETALLE: nombre=takis, precio=20.0, unidades=5
+[2026-05-28 22:51:51] ACCION: INSERT | TABLA: t_producto | DETALLE: nombre=chocolate, precio=15.0, unidades=21
+[2026-05-28 22:52:11] ACCION: INSERT | TABLA: t_producto | DETALLE: nombre=paletas, precio=5.0, unidades=15
+[2026-05-28 22:52:35] ACCION: BACKUP | TABLA: t_cliente | DETALLE: Archivo: respaldos\t_cliente_20260528_225235.json
+[2026-05-28 22:52:35] ACCION: BACKUP | TABLA: t_producto | DETALLE: Archivo: respaldos\t_producto_20260528_225235.json
+[2026-05-28 22:52:35] ACCION: BACKUP | TABLA: t_venta | DETALLE: Archivo: respaldos\t_venta_20260528_225235.json

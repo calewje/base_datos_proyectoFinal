@@ -1,0 +1,30 @@
+[
+    {
+        "id_cliente": 1,
+        "nombre": "chabela",
+        "correo": "lore@gmail.com",
+        "telefono": "5512369854",
+        "created_at": "2026-05-28 22:37:23"
+    },
+    {
+        "id_cliente": 2,
+        "nombre": "china",
+        "correo": "china@gmail.com",
+        "telefono": "5536981012",
+        "created_at": "2026-05-28 22:40:17"
+    },
+    {
+        "id_cliente": 3,
+        "nombre": "geovani",
+        "correo": "chino@gmail.com",
+        "telefono": "4563215987",
+        "created_at": "2026-05-28 22:42:06"
+    },
+    {
+        "id_cliente": 7,
+        "nombre": "migue",
+        "correo": "migue@gmail.com",
+        "telefono": "5586323214",
+        "created_at": "2026-05-28 22:49:35"
+    }
+]
